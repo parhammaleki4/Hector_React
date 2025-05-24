@@ -1,5 +1,4 @@
 import './Contact.css';
-import {  } from '@ant-design/icons';
 import { FaTelegram , FaWhatsapp ,FaPhone ,FaMessage} from "react-icons/fa6";
 
 

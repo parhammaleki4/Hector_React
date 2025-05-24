@@ -11,7 +11,78 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  margin: 20px 70px;
 }
 #produimg{
   width: 400px;
+}
+#produdata{
+  max-width: 400px;
+  text-align: right;
+  margin: 20px auto;
+}
+#contactss{
+  display: flex;
+  flex-direction: column;
+
+}
+#telegram{
+  box-sizing: border-box;
+  width: 160px;
+  height: 55px;
+  border: 1px solid hsl(240, 88%, 91%);
+  border-radius: 10px;
+  background-color: #0085E5;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
+}
+#whatsapp{
+  box-sizing: border-box;
+  width: 160px;
+  height: 55px;
+  border: 1px solid hsl(240, 88%, 91%);
+  border-radius: 10px;
+  background-color: #25D366;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
+}
+#phone{
+  box-sizing: border-box;
+  width: 160px;
+  height: 55px;
+  border: 1px solid hsl(240, 88%, 91%);
+  border-radius: 10px;
+  background-color: #045e94;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
+}
+#sms{
+  box-sizing: border-box;
+  width: 160px;
+  height: 55px;
+  border: 1px solid hsl(240, 88%, 91%);
+  border-radius: 10px;
+  background-color: #3c8134;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
 }
