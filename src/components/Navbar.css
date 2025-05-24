@@ -1,0 +1,31 @@
+.ant-menu-horizontal > .ant-menu-item::after {
+  border-bottom: 2px solid transparent !important;
+}
+
+.ant-menu-horizontal > .ant-menu-item:hover::after {
+  border-bottom: 2px solid #F2F4EC !important;
+}
+
+.ant-menu-horizontal > .ant-menu-item-selected::after {
+  border-bottom: 2px solid #F2F4EC !important;
+}
+
+.ant-menu-item-selected,
+.ant-menu-item:hover {
+  color: #F2F4EC !important; 
+}
+
+
+#fixNav{
+  position: fixed;
+  background-color: hsl(0, 0%, 100%);
+  z-index: 1000;
+  top:95px ;
+  width: 100%;
+  max-width: 1440px;
+}
+@media (max-width: 510px) {
+  #fixNav {
+    top: 70px;
+  }
+}

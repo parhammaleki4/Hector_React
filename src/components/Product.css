@@ -1,0 +1,17 @@
+#whitee{
+  padding-top: 141px;
+  display: block;
+}
+@media (max-width: 510px) {
+  #whitee{
+    padding-top: 116px;
+  }
+}
+#blocks{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#produimg{
+  width: 400px;
+}

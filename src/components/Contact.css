@@ -1,0 +1,29 @@
+#white{
+  padding-top: 150px;
+}
+@media (max-width: 510px) {
+  #white {
+    padding-top: 125px;
+  }
+}
+#block{
+  margin: 12px 20px;
+  border: 1px solid rgb(224, 224, 226);
+  border-radius: 15px;
+}
+#title{
+  margin: 30px 50px;
+}
+#telegram{
+  box-sizing: border-box;
+  width: 100px;
+  height: 50px;
+  border: 1px solid hsl(240, 88%, 91%);
+  background-color: blue;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

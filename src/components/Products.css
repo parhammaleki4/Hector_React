@@ -1,0 +1,145 @@
+#mainproducts{
+  padding-top: 145px;
+  margin: 0px auto;
+}
+@media (max-width: 510px) {
+  #mainproducts {
+    padding-top: 120px;
+  }
+}
+
+#body1{
+  width: 98%;
+  height: 100%;
+  display:  grid;
+  grid-template-columns:  repeat(auto-fill, minmax(250px, 1fr));
+}
+#product{
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 10px;
+  border: rgb(224, 224, 226) 0.5px solid;
+}
+@media (max-width: 510px) {
+  #product {
+    flex-direction: row;
+    height: 180px;
+  }
+}
+#imgProduct{
+  width: 175px;
+  margin-bottom: 40px;
+}
+@media (max-width: 510px) {
+  #imgProduct {
+    margin: 0px;
+  }
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  list-style: none;
+  gap: 8px;
+}
+.page-button a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 8px 12px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+}
+.page-button {
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #A7B194;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+.active {
+  background-color: #6B7C61;
+  color: white;
+  border-color: hsl(98, 12%, 38%);
+}
+
+.page-button:hover {
+  border-color: #435739;
+}
+.page-button:focus,
+.page-button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+#titleProduct{
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  line-clamp: 2;
+  -webkit-line-clamp: 2;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  line-height: 1.5em;
+  height: 3em;
+}
+#priceProduct{
+   text-align: left;
+   margin-top: 30px;
+}
+#catgorys{
+  display: flex;
+}
+#catgory{
+  margin: 20px 10px;
+  border: #435739 1px solid;
+  padding: 10px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+#catgory:active{
+  background-color: #A7B194;
+}
+
+  #toggle {
+    display: none;
+  }
+
+  label {
+    margin: 20px 10px;
+    border: #435739 1px solid;
+    padding: 10px 15px;
+    border-radius: 7px;
+    }
+
+  #toggle:active {
+  background-color: #A7B194;
+  }
+
+  #toggle1 {
+    display: none;
+  }
+
+  #toggle1:checked + label {
+  background-color: #A7B194;
+  }
+  #toggle2 {
+    display: none;
+  }
+
+  #toggle2:checked + label {
+  background-color: #A7B194;
+  }
+  #toggle3 {
+    display: none;
+  }
+
+  #toggle3:checked + label {
+    background-color: #A7B194;
+  }
