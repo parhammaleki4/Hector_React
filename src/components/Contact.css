@@ -12,18 +12,87 @@
   border-radius: 15px;
 }
 #title{
-  margin: 30px 50px;
+  max-width: 1440px;
+  text-align: center;
+  margin: 35px auto;
+  margin-bottom: 0px;
+}
+#contacts{
+  max-width: 1440px;
+  margin: 50px auto;
+  margin-top: 45px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns:  repeat(4, minmax(200px, 1fr));
+}
+@media (max-width: 840px) {
+  #contacts {
+    grid-template-columns:  repeat(2, minmax(200px, 1fr));
+  }
+}
+@media (max-width: 440px) {
+  #contacts {
+    grid-template-columns:  repeat(1, minmax(200px, 1fr));
+  }
 }
 #telegram{
   box-sizing: border-box;
-  width: 100px;
-  height: 50px;
+  width: 160px;
+  height: 55px;
   border: 1px solid hsl(240, 88%, 91%);
-  background-color: blue;
+  border-radius: 10px;
+  background-color: #0085E5;
   text-decoration: none;
   color: aliceblue;
   padding: 20px;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
+  margin: 10px auto;
+}
+#whatsapp{
+  box-sizing: border-box;
+  width: 160px;
+  height: 55px;
+  border: 1px solid hsl(240, 88%, 91%);
+  border-radius: 10px;
+  background-color: #25D366;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
+}
+#phone{
+  box-sizing: border-box;
+  width: 160px;
+  height: 55px;
+  border: 1px solid hsl(240, 88%, 91%);
+  border-radius: 10px;
+  background-color: #045e94;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
+}
+#sms{
+  box-sizing: border-box;
+  width: 160px;
+  height: 55px;
+  border: 1px solid hsl(240, 88%, 91%);
+  border-radius: 10px;
+  background-color: #3c8134;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
 }
