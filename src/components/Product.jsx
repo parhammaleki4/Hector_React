@@ -16,14 +16,17 @@ const Product = () => {
 
     {product.map((rec) => (
       <div id='blocks'>
-        <div>
+        <div id='imgdiv'>
           <img src={rec.img} id='produimg'/>
         </div>
         <div id='produdata'>
           <h3>{rec.title}</h3>
-          <div style={{textAlign:'left'}}>{rec.fprice} تومان</div>
+          <div id='discription'>{rec.discription}</div>
+          <div id='price'>{rec.fprice} تومان</div>
         </div>
-        <div id='contactss'>
+      </div>
+    ))}
+    <div id='contactss'>
           <a href="https://t.me/parhvm4" id="telegram">
             <div style={{textAlign:'center'}}>
               <div style={{fontSize:'19px',marginBottom:'3px'}}>Telegram</div>
@@ -31,7 +34,7 @@ const Product = () => {
             </div>
             <FaTelegram size='30px'/>
           </a>
-          <a href="https://wa.me/" id="whatsapp">
+          <a href="https://wa.me/YOUR_PHONE_NUMBER?text=URL_ENCODED_MESSAGE" id="whatsapp">
             <div style={{textAlign:'center'}}>
               <div style={{fontSize:'19px',marginBottom:'3px'}}>WhatsApp</div>
               <div style={{fontSize:'11px'}}>DM Us Now</div>
@@ -53,8 +56,6 @@ const Product = () => {
             <FaMessage size='29px'/>
           </a>
         </div>
-      </div>
-    ))}
 
   </div>);
 }

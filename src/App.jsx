@@ -6,18 +6,15 @@ import Products from './components/Products'
 import Product from './components/Product';
 import Footer from './components/Footer'
 import Contact from './components/Contact';
+import ScrollTop from './components/ScrollTop';
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
-  const [windowWidth, setWindowWidth] = useState(window.innerWidth);
-  const handleResize = () => { setWindowWidth(window.innerWidth) };
-  useEffect(() => { window.addEventListener('resize', handleResize) });
 
   return ( 
     <div className='contaner'>
       <Router>
+        <ScrollTop />
         <Routes>
           <Route path='/' element={
             <>
@@ -37,6 +34,7 @@ function App() {
               <Header />
               <Navbar />
               <Contact />
+              <Footer />
             </>} />
         </Routes>
       </Router>

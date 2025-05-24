@@ -9,22 +9,81 @@
 }
 #blocks{
   display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 20px 70px;
+  justify-content:right;
+  align-items:start;
+  margin: 20px 3%;
+}
+@media (max-width: 700px) {
+  #blocks{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+#imgdiv{
+  width: 32.5%;
+  aspect-ratio: 1 / 1;
 }
 #produimg{
-  width: 400px;
+  height: 100%;
+  width: fit-content;
+  border: 1px solid rgb(224, 224, 226);
+  border-radius: 15px;
+}
+@media (max-width: 700px) {
+  #imgdiv{
+    width: 80%;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+  }
 }
 #produdata{
-  max-width: 400px;
+  width: 65%;
+  min-height: 400px;
+  height: 100%;
+  padding: 20px;
+  margin-right: 20px;
   text-align: right;
-  margin: 20px auto;
-}
-#contactss{
   display: flex;
   flex-direction: column;
-
+  justify-content:space-between;
+}
+@media (max-width: 700px) {
+  #produdata{
+    margin-right: 0px;
+    width: 80%;
+    padding: 0px;
+  }
+}
+#discription{
+  margin: 10px 0px 20px 0px;
+}
+#price{
+  text-align: left;
+  margin-left: 10%;
+  margin-top: 40px;
+  font-weight:bold;
+}
+#contactss{
+  max-width: 800px;
+  margin: 50px auto;
+  margin-top: 45px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns:  repeat(4, minmax(200px, 1fr));
+}
+@media (max-width: 840px) {
+  #contactss {
+    grid-template-columns:  repeat(2, minmax(200px, 1fr));
+  }
+}
+@media (max-width: 440px) {
+  #contactss {
+    grid-template-columns:  repeat(1, minmax(200px, 1fr));
+  }
 }
 #telegram{
   box-sizing: border-box;
@@ -85,4 +144,8 @@
   justify-content: space-between;
   align-items: center;
   margin: 10px auto;
+}
+#color{
+  display: flex;
+  justify-content: right;
 }

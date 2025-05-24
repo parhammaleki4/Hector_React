@@ -19,8 +19,11 @@ const Products = () => {
     const handleCatgory = (x) => {
       if(catgory == x){
         setCatgory('')
+        window.scrollTo(0, 0);
       } else {
         setCatgory(x)
+        setCurrentPage1(0);
+        window.scrollTo(0, 0);
       }
     }
   
@@ -28,6 +31,7 @@ const Products = () => {
   const [currentPage, setCurrentPage] = useState(0);
   const handlePageClick = (event) => {
     setCurrentPage(event.selected);
+    window.scrollTo(0, 0);
   };
   const offset = currentPage * ITEMS_PER_PAGE;
   const currentItems = discount.slice(offset, offset + ITEMS_PER_PAGE);
@@ -37,6 +41,7 @@ const Products = () => {
   const [currentPage1, setCurrentPage1] = useState(0);
   const handlePageClick1 = (event) => {
     setCurrentPage1(event.selected);
+    window.scrollTo(0, 0);
   };
   const offset1 = currentPage1 * ITEMS_PER_PAGE;
   const currentItems1 = catgorylist.slice(offset1, offset1 + ITEMS_PER_PAGE);
