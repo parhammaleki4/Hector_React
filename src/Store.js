@@ -41,20 +41,24 @@ const amazingDiscountSlice = createSlice({
   ]}
 })
 
-const productSlice = createSlice({
-  name: 'product' , 
+const savecatSlice = createSlice({
+  name: 'saveCat' , 
   initialState: {
-    productID: 0
+    cat: '',
+    sat: 0
   },
   reducers: {
-    showProduct : (state , action) => {
-      state.productID = action.payload.productID;
-    } ,
+    saveCats : (state , action) => {
+      state.cat = action.payload.ccc;
+      state.sat = action.payload.sss;
+    },
+    saveSats : (state , action) => {
+    },
   }
 })
-export const {showProduct} = productSlice.actions;
+export const {saveCats,saveSats} = savecatSlice.actions;
 
 export const store = configureStore({reducer: {
   ADiscount : amazingDiscountSlice.reducer,
-  product : productSlice.reducer,
+  saveCat : savecatSlice.reducer,
 }})

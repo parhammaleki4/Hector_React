@@ -1,7 +1,8 @@
-import { useSelector } from 'react-redux';
+import {useDispatch , useSelector} from 'react-redux';
 import { useState } from "react";
 import ReactPaginate from "react-paginate";
 import { Link } from 'react-router-dom';
+import { saveCats } from './../Store';
 
 import './Products.css'
 
@@ -10,25 +11,26 @@ const ITEMS_PER_PAGE = 10;
 
 const Products = () => {
 
+  const dispatch = useDispatch();
+  const saveCat = useSelector((state)=> state.saveCat)
+  let daste = saveCat.cat;
+  let slide = saveCat.sat;
+
   const selector = useSelector((state)=> state.ADiscount)
   let discount = selector.discount;
 
-    const [catgory,setCatgory] = useState('');
+    const [catgory,setCatgory] = useState(daste);
     let catgorylist = discount.filter((i)=> i.catgory === catgory)
   
     const handleCatgory = (x) => {
-      if(catgory == x){
-        setCatgory('')
-        window.scrollTo(0, 0);
-      } else {
-        setCatgory(x)
-        setCurrentPage1(0);
-        window.scrollTo(0, 0);
-      }
+      setCatgory(x)
+      setCurrentPage(0);
+      setCurrentPage1(0);
+      window.scrollTo(0, 0);
     }
   
 
-  const [currentPage, setCurrentPage] = useState(0);
+  const [currentPage, setCurrentPage] = useState(slide);
   const handlePageClick = (event) => {
     setCurrentPage(event.selected);
     window.scrollTo(0, 0);
@@ -38,7 +40,7 @@ const Products = () => {
   const pageCount = Math.ceil(discount.length / ITEMS_PER_PAGE);
 
 
-  const [currentPage1, setCurrentPage1] = useState(0);
+  const [currentPage1, setCurrentPage1] = useState(slide);
   const handlePageClick1 = (event) => {
     setCurrentPage1(event.selected);
     window.scrollTo(0, 0);
@@ -60,7 +62,7 @@ const Products = () => {
           <div style={{display:'flex',justifyContent:'center'}}>
             <div id='body1' className="grid grid-cols-4 gap-4">
               {currentItems.map((rec, index) => (
-                <div>
+                <div onClick={()=>dispatch(saveCats( {ccc: catgory , sss: currentPage} ))}>
                   <Link to={`/product/${rec.id}`} style={{textDecoration:'none',color:'black'}}>
                     <div id='product' className="border p-2 rounded card">
                       <img src={rec.img} id='imgProduct'/>
@@ -96,7 +98,7 @@ const Products = () => {
           <div style={{display:'flex',justifyContent:'center'}}>
             <div id='body1' className="grid grid-cols-4 gap-4">
               {currentItems1.map((rec, index) => (
-                <div>
+                <div onClick={()=>dispatch(saveCats({ccc:catgory,sss:currentPage1}))}>
                   <Link to={`/product/${rec.id}`} style={{textDecoration:'none',color:'black'}}>
                     <div id='product' className="border p-2 rounded card">
                       <img src={rec.img} id='imgProduct'/>
