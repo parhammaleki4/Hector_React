@@ -26,6 +26,7 @@ const Products = () => {
       setCatgory(x)
       setCurrentPage(0);
       setCurrentPage1(0);
+      dispatch(saveCats({ccc: x ,sss:0}))
       window.scrollTo(0, 0);
     }
   
@@ -33,6 +34,7 @@ const Products = () => {
   const [currentPage, setCurrentPage] = useState(slide);
   const handlePageClick = (event) => {
     setCurrentPage(event.selected);
+    dispatch(saveCats({ccc:catgory,sss: event.selected}))
     window.scrollTo(0, 0);
   };
   const offset = currentPage * ITEMS_PER_PAGE;
@@ -43,6 +45,7 @@ const Products = () => {
   const [currentPage1, setCurrentPage1] = useState(slide);
   const handlePageClick1 = (event) => {
     setCurrentPage1(event.selected);
+    dispatch(saveCats({ccc:catgory,sss: event.selected}))
     window.scrollTo(0, 0);
   };
   const offset1 = currentPage1 * ITEMS_PER_PAGE;
