@@ -65,7 +65,7 @@ const Products = () => {
           <div style={{display:'flex',justifyContent:'center'}}>
             <div id='body1' className="grid grid-cols-4 gap-4">
               {currentItems.map((rec, index) => (
-                <div onClick={()=>dispatch(saveCats( {ccc: catgory , sss: currentPage} ))}>
+                <div>
                   <Link to={`/product/${rec.id}`} style={{textDecoration:'none',color:'black'}}>
                     <div id='product' className="border p-2 rounded card">
                       <img src={rec.img} id='imgProduct'/>
@@ -101,7 +101,7 @@ const Products = () => {
           <div style={{display:'flex',justifyContent:'center'}}>
             <div id='body1' className="grid grid-cols-4 gap-4">
               {currentItems1.map((rec, index) => (
-                <div onClick={()=>dispatch(saveCats({ccc:catgory,sss:currentPage1}))}>
+                <div>
                   <Link to={`/product/${rec.id}`} style={{textDecoration:'none',color:'black'}}>
                     <div id='product' className="border p-2 rounded card">
                       <img src={rec.img} id='imgProduct'/>
