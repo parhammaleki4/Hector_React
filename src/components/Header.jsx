@@ -3,15 +3,15 @@ import { FaSearch } from "react-icons/fa";
 
 const Header = () => {
   return (<>
-    <div style={{ position: 'fixed', backgroundColor: 'hsl(0, 0%, 100%)', zIndex: 1000, top: 0,width:'100%',maxWidth:'1440px'}}> 
+    <div style={{ position:'fixed', backgroundColor:'#2e3234', zIndex: 1000, top: 0,width:'100%',maxWidth:'1440px'}}> 
       <div id="line1">
         <div style={{display:'flex',alignItems:'center',width:'40%'}}>
           <FaSearch style={{position:'absolute',right:'32px',color:'rgb(161, 163, 168)'}}/>
           <input type="search" class="search"/>
         </div>
         <div style={{display:'flex',alignItems:'center'}}>
-          <img src="./../../8f8f.jpeg" alt="logo" id='namelogo'/>
-          <img src="./../../IMG_2520.jpg" alt="logo" id='logo'/>
+          <img src="./../../NameLogoWhite.png" alt="namelogo" id='namelogo'/>
+          <img src="./../../LogoWhite.png" alt="logo" id='logo'/>
         </div>
       </div>
     </div>

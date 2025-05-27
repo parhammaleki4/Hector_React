@@ -57,14 +57,19 @@
     padding: 0px;
   }
 }
+#titlepro{
+  color: whitesmoke;
+}
 #discription{
   margin: 10px 0px 20px 0px;
+  color: whitesmoke;
 }
 #price{
   text-align: left;
   margin-left: 10%;
   margin-top: 40px;
   font-weight:bold;
+  color: whitesmoke;
 }
 #contactss{
   max-width: 800px;

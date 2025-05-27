@@ -20,7 +20,7 @@ const Product = () => {
           <img src={rec.img} id='produimg'/>
         </div>
         <div id='produdata'>
-          <h3>{rec.title}</h3>
+          <h3 id='titlepro'>{rec.title}</h3>
           <div id='discription'>{rec.discription}</div>
           <div id='price'>{rec.fprice} تومان</div>
         </div>

@@ -18,7 +18,7 @@
   height: 350px;
   display: flex;
   flex-direction: column;
-  background-color: white;
+  background-color: #2e3234;
   justify-content: center;
   align-items: center;
   padding: 14px 10px;
@@ -88,10 +88,12 @@
   overflow: hidden;
   line-height: 1.5em;
   height: 3em;
+  color: whitesmoke;
 }
 #priceProduct{
    text-align: left;
    margin-top: 30px;
+   color: whitesmoke;
 }
 #catgorys{
   display: flex;

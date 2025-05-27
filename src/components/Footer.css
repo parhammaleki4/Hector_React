@@ -1,9 +1,10 @@
+
 #footerblocks{
   width: 100%;
   margin: 0px auto;
   margin-top: 20px;
   min-height: 300px;
-  background-color: #D9DFCC;
+  background-color: hsl(100, 10%, 24%);
   padding: 50px;
   display: flex;
 }
@@ -14,7 +15,7 @@
 }
 #footerdis{
   width: 100%;
-  color: #605f5f;
+  color: whitesmoke;
   font-size: 12px;
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -35,6 +36,7 @@
   align-items: center ;
   display: flex ;
   margin-left: 10px ;
+  color: whitesmoke;
 }
 #footer1{
   width: 50%;

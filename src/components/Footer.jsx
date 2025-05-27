@@ -3,7 +3,7 @@ const Footer = () => {
   return ( 
     <div id="footerblocks">
       <div id='footer1'>
-        <div style={{marginBottom:'20px',width:'100%'}}>
+        <div style={{marginBottom:'20px',width:'100%',color:'whitesmoke'}}>
           درباره‌ی ما
         </div>
         <div id='footerdis'>
@@ -11,10 +11,10 @@ const Footer = () => {
         </div>
       </div>
       <div id='footer2'>
-        <div style={{marginBottom:'20px',width:'100%'}}>
+        <div style={{marginBottom:'20px',width:'100%',color:'whitesmoke'}}>
           آدرس
         </div>
-        <div style={{width:'100%',color:'#605f5f',fontSize:'12px',marginBottom:'50px'}}>
+        <div style={{width:'100%',color:'whitesmoke',fontSize:'12px',marginBottom:'50px'}}>
           برای استفاده از مطالب دیجی‌کالا، داشتن «هدف غیرتجاری» و ذکر «منبع» کافیست. تمام حقوق اين وب‌سايت نیز برای شرکت نوآوران فن آوازه (فروشگاه آنلاین دیجی‌کالا) است. 
         </div>
         <div style={{display:'flex',justifyContent:'left'}}>
