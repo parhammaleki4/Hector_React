@@ -28,6 +28,7 @@
   #product {
     flex-direction: row;
     height: 180px;
+    padding-right: 0px;
   }
 }
 #imgProduct{
@@ -37,6 +38,8 @@
 @media (max-width: 510px) {
   #imgProduct {
     margin: 0px;
+    margin-left: 10px;
+    width: 150px;
   }
 }
 .pagination {
