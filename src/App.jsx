@@ -6,7 +6,7 @@ import Product from './components/Product';
 import Footer from './components/Footer'
 import Contact from './components/Contact';
 import ScrollTop from './components/ScrollTop';
-import Info from './components/info';
+import Info from './components/Info';
 import './App.css'
 
 function App() {
