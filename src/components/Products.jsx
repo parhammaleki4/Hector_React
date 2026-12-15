@@ -2,7 +2,7 @@ import {useDispatch , useSelector} from 'react-redux';
 import { useState } from "react";
 import ReactPaginate from "react-paginate";
 import { Link } from 'react-router-dom';
-import { saveCats } from './../Store';
+import { saveCats } from '../Store';
 
 import './Products.css'
 

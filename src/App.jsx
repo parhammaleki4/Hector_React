@@ -6,6 +6,7 @@ import Product from './components/Product';
 import Footer from './components/Footer'
 import Contact from './components/Contact';
 import ScrollTop from './components/ScrollTop';
+import Info from './components/info';
 import './App.css'
 
 function App() {
@@ -33,6 +34,12 @@ function App() {
               <Header />
               <Navbar />
               <Contact />
+              <Footer />
+            </>} />
+          <Route path="info" element={<>
+              <Header />
+              <Navbar />
+              <Info />
               <Footer />
             </>} />
         </Routes>

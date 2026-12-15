@@ -1,6 +1,7 @@
 #mainproducts{
   padding-top: 145px;
   margin: 0px auto;
+  margin-bottom: 50px;
 }
 @media (max-width: 510px) {
   #mainproducts {
@@ -18,7 +19,7 @@
   height: 350px;
   display: flex;
   flex-direction: column;
-  background-color: #2e3234;
+  background-color: hsl(0, 0%, 100%);
   justify-content: center;
   align-items: center;
   padding: 14px 10px;
@@ -91,12 +92,12 @@
   overflow: hidden;
   line-height: 1.5em;
   height: 3em;
-  color: whitesmoke;
+  color: hwb(0 0% 100%);
 }
 #priceProduct{
    text-align: left;
    margin-top: 30px;
-   color: whitesmoke;
+   color: #000000;
 }
 #catgorys{
   display: flex;

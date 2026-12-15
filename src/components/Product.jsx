@@ -14,7 +14,7 @@ const Product = () => {
 
   return (<div id="whitee">
 
-    {product.map((rec) => (
+    {product.map((rec) => ( 
       <div id='blocks'>
         <div id='imgdiv'>
           <img src={rec.img} id='produimg'/>
